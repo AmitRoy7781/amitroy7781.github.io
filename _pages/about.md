@@ -376,6 +376,12 @@ Before joining Purdue CS in the Fall of 2022, I worked as a research assistant i
 #  Teaching Experience
 <b>Teaching Assistant, Department of Computer Science, Purdue University</b>
 <ul>
+  <li>
+    <strong> </strong> 
+    CS37300: Data Mining and Machine Learning, Spring 2027<br>
+    Instructors: Prof. Mary Anne Smart, Prof. Steve Hanneke
+  </li>
+  
    <li>
     <strong> </strong> 
     CS37300: Data Mining and Machine Learning, Fall 2026<br>
@@ -385,7 +391,7 @@ Before joining Purdue CS in the Fall of 2022, I worked as a research assistant i
   <li>
     <strong> </strong> 
     CS37300: Data Mining and Machine Learning, Spring 2026<br>
-    Instructors: Prof. Rajiv Khanna, Prof. Mary Anne Smart, Prof. Ruqi Zhang
+    Instructors: Prof. Rajiv Khanna, Prof. Ruqi Zhang, Prof. Mary Anne Smart 
   </li>
   
    <li>
